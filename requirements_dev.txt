@@ -8,6 +8,6 @@ pytest-cov==7.1.0
 pytest==9.2.0
 ruff==0.17.8
 
-typer==0.29.4
+typer==0.29.5
 cookiecutter==2.7.1
 gitpython==3.2.1
